@@ -1,17 +1,21 @@
 [url "git@github.com:"]
-  insteadOf = https://github.com
+  insteadOf = https://github.com/
 
 [user]
 	name = strbrgr
-	email = jocsti@web.de
 
 [init]
   defaultBranch = main
+
 [core]
 	excludesfile = /Users/blitz/.gitignore
 
 [color]  
   diff = auto  
   status = auto  
+
 [branch]  
   autosetuprebase = always
+
+[safe]
+	directory = /Users/blitz/Documents/ardupilot
