@@ -30,20 +30,6 @@ A modern, user-friendly shell with smart autocompletions and clean syntax.
 - Configured for Rust, Node.js, pnpm, and LM Studio development
 - Handy aliases: `n` (nvim .), `c` (clear), `..` (cd ..)
 
-### WezTerm
-
-A GPU-accelerated terminal emulator written in Rust.
-
-**Configuration highlights:**
-
-- Tokyo Night color scheme
-- JetBrains Mono Nerd Font at 16pt
-- tmux-style keybindings with `Ctrl+b` as leader key
-- **Project picker** (`Leader + s`) - quickly switch between projects in ~/Code
-- Workspace management for organizing multiple project sessions
-- Custom tab titles showing only folder names
-- Visual dimming of inactive panes
-
 ### Neovim
 
 Powered by LazyVim - a Neovim setup focused on simplicity and extensibility.
