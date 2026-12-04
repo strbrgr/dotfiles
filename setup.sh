@@ -90,7 +90,6 @@ copy_dotfiles() {
   # List of directories to copy to ~/.config
   local config_dirs=(
     "nvim"
-    "wezterm"
     "fish"
     # Add more config directories here as needed
   )
