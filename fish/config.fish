@@ -17,7 +17,6 @@ fish_add_path --global --prepend \
     /opt/homebrew/opt/node@22/bin \
     "$HOME/.cargo/bin" \
     "$HOME/.local/bin" \
-    "$HOME/.opencode/bin" \
     "$HOME/.lmstudio/bin"
 
 # pnpm
