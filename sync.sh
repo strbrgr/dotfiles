@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Directory containing your dotfiles repo
-DOTFILES_DIR="$HOME/Code/strbrgr/dotfiles"
+DOTFILES_DIR="$HOME/Code/dotfiles"
 
 # Function to create a symlink
 link_file() {
